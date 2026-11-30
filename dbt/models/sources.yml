@@ -1,0 +1,9 @@
+version: 2
+sources:
+  - name: raw
+    database: CRYPTO
+    schema: RAW
+    tables:
+      - name: coin_market_raw
+      - name: global_raw
+      - name: live_prices

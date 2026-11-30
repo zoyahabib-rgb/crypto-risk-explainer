@@ -1,0 +1,11 @@
+coin_id,symbol,name,category,is_stablecoin
+bitcoin,BTC,Bitcoin,Major coin,false
+ethereum,ETH,Ethereum,Major coin,false
+tether,USDT,Tether,Stablecoin,true
+ripple,XRP,XRP,Major coin,false
+binancecoin,BNB,BNB,Major coin,false
+solana,SOL,Solana,Major coin,false
+usd-coin,USDC,USD Coin,Stablecoin,true
+dogecoin,DOGE,Dogecoin,Meme coin,false
+cardano,ADA,Cardano,Major coin,false
+tron,TRX,TRON,Major coin,false
